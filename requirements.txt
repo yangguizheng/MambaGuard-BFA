@@ -1,0 +1,18 @@
+# Recorded experiment versions; install the CUDA 12.6 PyTorch wheel first.
+torch==2.7.1
+triton==3.3.1; platform_system == "Linux" and platform_machine == "x86_64"
+mamba-ssm==2.2.4; platform_system == "Linux" and platform_machine == "x86_64"
+transformers==4.49.0
+
+# Supporting packages: exact versions were not recorded in the experiment manifest.
+numpy>=1.24,<3
+pandas>=2.0,<3
+pyarrow>=12
+matplotlib>=3.7,<4
+SciencePlots>=2.1,<3
+einops>=0.7
+causal-conv1d>=1.4.0,<1.6; platform_system == "Linux" and platform_machine == "x86_64"
+ninja>=1.11
+packaging>=23
+setuptools>=68
+wheel>=0.41

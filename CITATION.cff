@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this software release."
+type: software
+version: 0.1.0
+title: "MambaGuard-BFA"
+repository-code: "https://github.com/yangguizheng/MambaGuard-BFA"
+abstract: >-
+  Research software for orthogonal model transforms, Contractive Tied
+  Decomposition, group-bound sanitization, and selective protection against
+  bit-flip attacks on Mamba language models, with Transformer controls,
+  simulated W8A16 quantization, random hardware faults, and runtime measurements.
+authors:
+  - family-names: Yang
+    given-names: Guizheng
+    affiliation: Hechi University
+  - family-names: Luo
+    given-names: Chengdong
+    affiliation: Hechi University
+  - family-names: Tan
+    given-names: Kejiu
+    affiliation: Hechi University
+  - family-names: Zhou
+    given-names: Jingsong
+    affiliation: Hechi University
+license: MIT
+keywords:
+  - Mamba
+  - state space models
+  - bit-flip attacks
+  - fault tolerance
+  - quantization
